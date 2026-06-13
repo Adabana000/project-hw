@@ -16,7 +16,9 @@ body{
     padding: 0 15px;
 }
 .features{
+  display: inline-block;
     max-width: 371px;
+    width: 100%;
 }
 .product__title{
         font-size: 36px;
@@ -43,6 +45,16 @@ body{
     color: #000;
     margin-bottom: 26px;
     font-family: "Open Sans", sans-serif;
+}
+.icon-wrapper{
+    display: inline-block;
+    max-width: 371px;
+    width: 100%;
+}
+.icon-wrapper3{
+    display: inline-block;
+    max-width: 371px;
+    width: 100%;
 }
 
 
@@ -119,7 +131,22 @@ body{
         margin-bottom: 2px;
         margin-top: 2px;
         background-color: #fff;
-   
 }
+.Basic{
+    display: inline-block;
+    max-width: 371px;
+    width: 100%;
+}
+.Optima{
+display: inline-block;
+    max-width: 371px;
+    width: 100%;
+}
+.Pro{
+display: inline-block;
+    max-width: 371px;
+    width: 100%;
+}
+
 
 
